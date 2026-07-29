@@ -7,11 +7,11 @@ class Employee:
     def __str__(self):
         return f"Name: {self.name}, Position: {self.position}, Salary: {self.salary}"
 
-employees = []
-    # Employee("Nguyen Van A", "Manager", 2500),
-    # Employee("Tran Thi B", "Developer", 1800),
-    # Employee("Le Van C", "Tester", 1500)
-
+employees = [
+    Employee("Nguyen Van A", "Manager", 2500),
+    Employee("Tran Thi B", "Developer", 1800),
+    Employee("Le Van C", "Tester", 1500)
+]
 
 # emp = Employee("Le Van Tuan", "Tester", 1500)
 
